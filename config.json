@@ -1,0 +1,13 @@
+
+    {
+    "image_size": 300,
+    "batch_size": 16,
+    "num_epochs": 50,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-4,
+    "num_workers": 4,
+    "num_classes": 21,
+    "model_save_path": "best_model.pth",
+    "random_seed": 42
+    }
+    
